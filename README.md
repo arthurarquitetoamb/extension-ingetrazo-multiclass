@@ -98,7 +98,6 @@ Changes execute through IngeTrazo's native `SnapshotImport` history, supporting 
 ---
 
 ## License
-<img width="1344" height="756" alt="mult" src="https://github.com/user-attachments/assets/ac38f158-2f9b-4b44-a960-b4322de24fbc" />
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
