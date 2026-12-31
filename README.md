@@ -1,6 +1,6 @@
 # Multiclass for IngeTrazo
 
-**Many classifications for one IngeTrazo object** — with a live Browser, filterable List exports, embedded Markdown notes, and saved Visualization compositions featuring independent per-Matching section cuts and custom cut-fill colors.
+**Many classifications for one IngeTrazo object** — with a live Browser, filterable List exports, embedded Markdown notes, and saved Visualization compositions by hybrid behaviors featuring independent per-Matching section cuts and custom cut-fill colors.
 
 <img width="1344" height="756" alt="mult" src="https://github.com/user-attachments/assets/779b7942-2353-4a6a-96c8-f911fe15dd40" />
 
@@ -55,7 +55,7 @@ The panel organizes every workflow into five tabs:
 ### 5. Visualization Compositions & Independent Section Cuts
 Save named visual compositions where every **Matching** row controls three properties independently (every row is permanently active — **no Use checkbox column**):
 
-- **Behaviour:** `Normal`, `Wire`, `Highlight`, `Ghost / X-Ray`, `Colorize`, or `Hidden`.
+- **Behaviour:** Normal, Wire, Highlight, Ghost / X-Ray, Colorize, and Hidden, each with behavior per Matching in hierarchy combinations on the same hybrid visualization, allowing great presentation flexibility."
 - **Section:** Dynamically populated from the active document:
   - `Follow cut` — follows the active native *Section Box* or *Section Plane* (default).
   - `Ignore cut` — stays completely uncut and visible.
